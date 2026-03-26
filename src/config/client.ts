@@ -30,8 +30,8 @@ export const client = {
   twitter: "",
 
   // Reviews
-  googleRating: "5.0",
-  reviewCount: "0",
+  googleRating: "5",
+  reviewCount: "3",
 
   // Services
   services: [
@@ -79,9 +79,9 @@ export const client = {
 
   // Reviews — placeholder
   reviews: [
-    { name: "Happy Customer", rating: 5, text: "Excellent work, very professional team. Would highly recommend to anyone looking for quality landscaping.", date: "2025" },
-    { name: "Satisfied Client", rating: 5, text: "Transformed our garden completely. Great communication throughout the project.", date: "2025" },
-    { name: "Local Resident", rating: 5, text: "Reliable, punctual and the finished result exceeded our expectations.", date: "2025" },
+    { name: "Morgan Barnard", rating: 5, text: "The owner was very friendly and quoted us significantly less than other places. The quality of the work was excellent, and we’re very happy with the results! It’s a business you can trust, and we’ll definitely be returning. ", date: "4 months ago" },
+    { name: "J.T.KICKERZ J.T.KICKERZ", rating: 5, text: "Absolutely thrilled with the work carried out by Cole and Ed from Alliance Landscspes. First class from beginning to end, they worked with skill and expertise in a …  ", date: "4 months ago" },
+    { name: "Alex Dodge", rating: 5, text: "I can highly recommend Alliance Landscapes! Cole efficiently responded to my request to remove a tree stump, and was able to offer me an appointment within only three days. Cole was professional upon interaction, and clearly is a very …  ", date: "3 months ago" },
   ] as { name: string; rating: number; text: string; date: string; badge?: string }[],
 
   // SEO
